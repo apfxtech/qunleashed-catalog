@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: 64e54527446bc248f3b790e5ef02e67908b67a02
+    commit_sha: 981826ad5e4c94e210b16712f3bba92e7e0e7ecd
     subdir: non_catalog_apps/quadrastic
 id: quadrastic
 category: Games/Arcade

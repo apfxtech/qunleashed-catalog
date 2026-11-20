@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: 6b33af2966bfc5efb9183d45d46a0a1c41aea196
+    commit_sha: 64182ebf87e21232a98e53c90ffd7a5de2d52c2e
     subdir: apps_source_code/esubghz_chat
 description: "@README.md"
 changelog: "v1.1 - Release, v1.2 - Fixes and imporvements"
