@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: a174c63c3df1433ff9edb3434318eec0e2ff7f0e
+    commit_sha: 0eef8a01dbf23ec6d9e4b33aae8a2b740af34a05
     subdir: base_pack/pocsag_pager
 id: pocsag_pager
 author: '@xMasterX & @Shmuma & (Improved decoder by @htotoo)'
