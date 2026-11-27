@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: a174c63c3df1433ff9edb3434318eec0e2ff7f0e
+    commit_sha: b23f822b1b0bcd56bef075526a4b38e3e24a486f
     subdir: non_catalog_apps/esp_flasher
 id: esp_flasher
 author: "@0xchocolate"
