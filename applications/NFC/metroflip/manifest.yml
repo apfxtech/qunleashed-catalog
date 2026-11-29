@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: f91dbc771f62b7346af3f3e4da74fc2776d52910
+    commit_sha: 69e852d933b3c1a0299e258363829f40d63c9dbd
     subdir: non_catalog_apps/metroflip
 id: metroflip
 category: NFC
