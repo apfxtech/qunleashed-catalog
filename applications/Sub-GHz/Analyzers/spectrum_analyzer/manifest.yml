@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: 4d5e62801de626d7d799daea5ddd8a48e8b353b8
+    commit_sha: c63bcf8fada3e3422da65f586834b2126ceeef46
     subdir: base_pack/spectrum_analyzer
 id: spectrum_analyzer
 category: Sub-GHz/Analyzers
