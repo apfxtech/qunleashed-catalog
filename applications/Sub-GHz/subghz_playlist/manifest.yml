@@ -2,6 +2,6 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: 6a81d05018a09f4963982c52d63689e88d02b85a
+    commit_sha: 509064585bd87bb0f3aa70e054fba286413a6c5a
     subdir: base_pack/playlist
 id: subghz_playlist
