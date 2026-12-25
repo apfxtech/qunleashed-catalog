@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: 80ad6c2f4636abfdea643e8ac443b38f99a66874
+    commit_sha: 963aab27903bded68caf06be6cc94082235d8d90
     subdir: non_catalog_apps/seader
 id: seader
 author: "@bettse"
