@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: 8b325ffc8becf1dd8433c2b99c235b00bc91bb47
+    commit_sha: 1296a4ea1c43ce039de0641a8cdcecb53edc8def
     subdir: base_pack/subghz_wardriving
 id: subghz_wardriving
 author: "@Dmitry422"
