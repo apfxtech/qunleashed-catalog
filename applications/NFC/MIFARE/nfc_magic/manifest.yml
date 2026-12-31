@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/xMasterX/all-the-plugins.git
-    commit_sha: ed2df51e2bb852f25d288e9204dae5755a1086ed
+    commit_sha: d5670c6624923287ff5bf2980b936e209f9affd2
     subdir: base_pack/nfc_magic
 id: nfc_magic
 category: NFC/MIFARE
